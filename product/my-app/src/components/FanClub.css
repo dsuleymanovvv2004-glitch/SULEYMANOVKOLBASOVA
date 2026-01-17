@@ -1,0 +1,374 @@
+/* components/FanClub.css */
+
+.fan-club {
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  background-color: #1E1E1E;
+  position: relative;
+}
+
+.section-content {
+  position: relative;
+  z-index: 2;
+  max-width: 1200px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 0 60px;
+}
+
+.fan-club__header {
+  text-align: left;
+  margin-bottom: 2rem;
+}
+
+.fan-club__main-title {
+  font-family: 'Actay', sans-serif;
+  font-size: 2.8rem;
+  font-weight: 700;
+  font-style: italic;
+  color: #FFFFFF;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  margin-bottom: 0.5rem;
+  line-height: 1;
+}
+
+.title-line {
+  width: 60px;
+  height: 2px;
+  background-color: #FFFFFF;
+  margin-top: 0.5rem;
+}
+
+.fan-club__content {
+  display: flex;
+  flex-direction: column;
+  gap: 3rem;
+}
+
+.form-container {
+  width: 100%; 
+  max-width: 800px; 
+  margin: 0 auto;
+}
+
+.subscription-form {
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(10px);
+  border-radius: 10px;
+  padding: 2rem;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  width: 100%;
+}
+
+.form__title {
+  font-family: 'Actay', sans-serif;
+  font-size: 1.5rem;
+  color: #FFFFFF;
+  margin-bottom: 1rem;
+  text-align: left;
+}
+
+.form__subtitle {
+  color: rgba(255, 255, 255, 0.8);
+  text-align: left;
+  margin-bottom: 1.5rem;
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+.subscribe-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+}
+
+.form-group {
+  position: relative;
+}
+
+.input-with-btn {
+  display: flex;
+  gap: 1rem;
+  width: 100%;
+}
+
+.email-input {
+  flex: 1;
+  padding: 0.8rem 1rem;
+  background: rgba(255, 255, 255, 0.07);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 6px;
+  color: #FFFFFF;
+  font-family: 'Actay', sans-serif;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+  width: 100%;
+}
+
+.email-input::placeholder {
+  color: rgba(255, 255, 255, 0.5);
+}
+
+.email-input:focus {
+  outline: none;
+  border-color: #FFFFFF;
+  background: rgba(255, 255, 255, 0.1);
+  box-shadow: 0 0 0 2px rgba(255, 255, 255, 0.1);
+}
+
+.email-input--error {
+  border-color: #ff4444;
+  background: rgba(255, 68, 68, 0.05);
+}
+
+.subscribe-btn {
+  background: #FFFFFF;
+  color: #1E1E1E;
+  border: none;
+  border-radius: 6px;
+  padding: 0.8rem 1.5rem;
+  font-family: 'Actay', sans-serif;
+  font-weight: 700;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  white-space: nowrap;
+}
+
+.subscribe-btn:hover {
+  background: rgba(255, 255, 255, 0.9);
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.checkbox-group {
+  position: relative;
+}
+
+.checkbox-label {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.8rem;
+  cursor: pointer;
+}
+
+.checkbox-input {
+  display: none;
+}
+
+.checkbox-custom {
+  width: 20px;
+  height: 20px;
+  border: 2px solid rgba(255, 255, 255, 0.3);
+  border-radius: 4px;
+  margin-top: 2px;
+  position: relative;
+  transition: all 0.3s ease;
+  flex-shrink: 0;
+}
+
+.checkbox-input:checked + .checkbox-custom {
+  background: #FFFFFF;
+  border-color: #FFFFFF;
+}
+
+.checkbox-input:checked + .checkbox-custom::after {
+  content: '✓';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: #1E1E1E;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.checkbox-input--error + .checkbox-custom {
+  border-color: #ff4444;
+}
+
+.checkbox-text {
+  color: rgba(255, 255, 255, 0.9);
+  font-size: 0.85rem;
+  line-height: 1.4;
+  flex: 1;
+}
+
+.error-message {
+  display: block;
+  color: #ff4444;
+  font-size: 0.85rem;
+  margin-top: 0.3rem;
+  padding-left: 0.3rem;
+}
+
+.form-note {
+  color: rgba(255, 255, 255, 0.6);
+  font-size: 0.75rem;
+  line-height: 1.4;
+  text-align: left;
+  margin-top: 0.5rem;
+}
+
+.fan-club__text {
+  max-width: 800px;
+}
+
+.fan-club__description {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+/* Сообщение об успешной подписке */
+.subscription-success {
+  background: rgba(0, 168, 107, 0.1);
+  backdrop-filter: blur(10px);
+  border-radius: 10px;
+  padding: 2rem;
+  border: 1px solid rgba(0, 168, 107, 0.3);
+  text-align: center;
+  animation: fadeIn 0.5s ease;
+}
+
+.success-icon {
+  width: 60px;
+  height: 60px;
+  background: #00A86B;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2rem;
+  color: #FFFFFF;
+  margin: 0 auto 1rem;
+}
+
+.success-title {
+  font-family: 'Actay', sans-serif;
+  font-size: 1.5rem;
+  color: #00A86B;
+  margin-bottom: 1rem;
+}
+
+.success-message {
+  color: rgba(255, 255, 255, 0.9);
+  font-size: 1rem;
+  line-height: 1.6;
+  margin-bottom: 1.5rem;
+  max-width: 400px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.success-btn {
+  background: transparent;
+  color: #00A86B;
+  border: 1px solid #00A86B;
+  border-radius: 6px;
+  padding: 0.8rem 1.5rem;
+  font-family: 'Actay', sans-serif;
+  font-weight: 700;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.success-btn:hover {
+  background: #00A86B;
+  color: #FFFFFF;
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(0, 168, 107, 0.3);
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+/* Адаптивность */
+@media (max-width: 1200px) {
+  .section-content {
+    padding: 0 50px;
+  }
+  
+  .fan-club__main-title {
+    font-size: 2.5rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .section-content {
+    padding: 0 30px;
+  }
+  
+  .fan-club__main-title {
+    font-size: 2rem;
+  }
+  
+  .fan-club__description {
+    font-size: 1rem;
+  }
+  
+  .subscription-form {
+    padding: 1.5rem;
+  }
+  
+  .input-with-btn {
+    flex-direction: column;
+    gap: 0.8rem;
+  }
+  
+  .subscribe-btn {
+    width: 100%;
+    padding: 0.8rem;
+  }
+  
+  .email-input {
+    padding: 0.7rem 0.9rem;
+    font-size: 0.95rem;
+  }
+  
+  .success-icon {
+    width: 50px;
+    height: 50px;
+    font-size: 1.5rem;
+  }
+  
+  .success-title {
+    font-size: 1.3rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .section-content {
+    padding: 0 20px;
+  }
+  
+  .fan-club__main-title {
+    font-size: 1.8rem;
+  }
+  
+  .subscription-form {
+    padding: 1.2rem;
+  }
+  
+  .form__title {
+    font-size: 1.3rem;
+  }
+  
+  .checkbox-label {
+    align-items: center;
+  }
+  
+  .checkbox-custom {
+    margin-top: 0;
+  }
+  
+  .subscription-success {
+    padding: 1.5rem;
+  }
+}

@@ -1,0 +1,140 @@
+.header {
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.header__background {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}
+
+.header__image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 30%; /* Обрезаем сверху, показываем от груди */
+  filter: brightness(0.7);
+}
+
+.header__overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(
+    to bottom,
+    rgba(30, 30, 30, 0.8) 0%,
+    rgba(30, 30, 30, 0.4) 50%,
+    rgba(30, 30, 30, 0.8) 100%
+  );
+}
+
+.section-content {
+  position: relative;
+  z-index: 2;
+  max-width: 1200px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 0 60px; /* Отступ слева для навигации */
+}
+
+.header__content {
+  text-align: left; /* Выравнивание по левому краю */
+  max-width: 800px;
+}
+
+.header__title {
+  font-size: 5rem;
+  font-weight: 700;
+  font-style: italic;
+  text-transform: uppercase;
+  color: #FFFFFF;
+  margin-bottom: 1rem;
+  letter-spacing: 3px;
+  line-height: 1;
+}
+
+.header__subtitle {
+  font-size: 2.5rem;
+  font-weight: 700;
+  font-style: italic;
+  color: #FFFFFF;
+  margin-bottom: 1.5rem;
+  line-height: 1.2;
+}
+
+.header__description {
+  font-size: 1.2rem;
+  color: rgba(255, 255, 255, 0.9);
+  line-height: 1.6;
+  max-width: 600px;
+}
+
+/* Адаптивность */
+@media (max-width: 1200px) {
+  .section-content {
+    padding: 0 50px;
+  }
+  
+  .header__title {
+    font-size: 4rem;
+  }
+  
+  .header__subtitle {
+    font-size: 2.2rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .section-content {
+    padding: 0 30px;
+  }
+  
+  .header__title {
+    font-size: 3rem;
+    letter-spacing: 2px;
+  }
+  
+  .header__subtitle {
+    font-size: 1.8rem;
+  }
+  
+  .header__description {
+    font-size: 1rem;
+  }
+  
+  .header__image {
+    object-position: center 40%;
+  }
+}
+
+@media (max-width: 480px) {
+  .section-content {
+    padding: 0 20px;
+  }
+  
+  .header__title {
+    font-size: 2.5rem;
+  }
+  
+  .header__subtitle {
+    font-size: 1.5rem;
+  }
+  
+  .header__description {
+    font-size: 0.95rem;
+  }
+  
+  .header__image {
+    object-position: center 50%;
+  }
+}

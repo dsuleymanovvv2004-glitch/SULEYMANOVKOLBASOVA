@@ -1,0 +1,261 @@
+/* components/Career.css */
+
+.career {
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  background-color: #1E1E1E;
+  position: relative;
+}
+
+.section-content {
+  position: relative;
+  z-index: 2;
+  max-width: 1200px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 0 60px;
+}
+
+.career__header {
+  text-align: left;
+  margin-bottom: 2rem;
+}
+
+.career__main-title {
+  font-family: 'Actay', sans-serif;
+  font-size: 2.8rem;
+  font-weight: 700;
+  font-style: italic;
+  color: #FFFFFF;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  margin-bottom: 0.5rem;
+  line-height: 1;
+}
+
+.career__subtitle {
+  font-size: 2rem;
+  font-weight: 700;
+  font-style: italic;
+  color: #FFFFFF;
+  margin-bottom: 0.5rem;
+  line-height: 1;
+}
+
+.title-line {
+  width: 60px;
+  height: 2px;
+  background-color: #FFFFFF;
+  margin-top: 0.5rem;
+}
+
+.career__content {
+  display: flex;
+  flex-direction: column;
+  gap: 3rem;
+  position: relative;
+}
+
+.career__text {
+  text-align: left;
+}
+
+.career__description {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  color: rgba(255, 255, 255, 0.9);
+  max-width: 800px;
+}
+
+.career__clubs {
+  width: 100%;
+  margin-top: 1rem;
+}
+
+.clubs-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.club-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  position: relative;
+  flex: 1;
+  min-width: 150px;
+  padding: 1rem 0;
+}
+
+.club-logo {
+  width: 80px;
+  height: 80px;
+  margin-bottom: 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: white;
+  border-radius: 50%;
+  padding: 10px;
+}
+
+.club-logo img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.club-info {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.club-name {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #FFFFFF;
+}
+
+.club-years {
+  font-family: 'Actay', sans-serif;
+  font-weight: 700;
+  font-size: 1rem;
+  color: #FFFFFF;
+}
+
+.club-country {
+  font-size: 0.9rem;
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.timeline-arrow {
+  position: absolute;
+  right: -0.75rem;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #FFFFFF;
+  font-size: 1.5rem;
+}
+
+/* Убираем стрелку у последнего элемента */
+.club-item:last-child .timeline-arrow {
+  display: none;
+}
+
+/* Адаптивность */
+@media (max-width: 1200px) {
+  .section-content {
+    padding: 0 50px;
+  }
+  
+  .career__main-title {
+    font-size: 2.5rem;
+  }
+  
+  .career__subtitle {
+    font-size: 1.8rem;
+  }
+  
+  .club-item {
+    min-width: 130px;
+  }
+  
+  .club-logo {
+    width: 70px;
+    height: 70px;
+  }
+}
+
+@media (max-width: 992px) {
+  .clubs-row {
+    justify-content: center;
+    gap: 2rem;
+  }
+  
+  .club-item {
+    flex: 0 0 calc(50% - 2rem);
+    min-width: 140px;
+  }
+  
+  .timeline-arrow {
+    right: -1rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .section-content {
+    padding: 0 30px;
+  }
+  
+  .career__main-title {
+    font-size: 2rem;
+  }
+  
+  .career__subtitle {
+    font-size: 1.5rem;
+  }
+  
+  .career__description {
+    font-size: 1rem;
+  }
+  
+  .career__content {
+    gap: 2rem;
+  }
+  
+  .club-logo {
+    width: 60px;
+    height: 60px;
+  }
+  
+  .club-name {
+    font-size: 1.1rem;
+  }
+  
+  .timeline-arrow {
+    font-size: 1.2rem;
+    right: -0.8rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .section-content {
+    padding: 0 20px;
+  }
+  
+  .career__main-title {
+    font-size: 1.8rem;
+  }
+  
+  .career__subtitle {
+    font-size: 1.3rem;
+  }
+  
+  .clubs-row {
+    flex-direction: column;
+    gap: 1.5rem;
+  }
+  
+  .club-item {
+    flex: 0 0 auto;
+    width: 100%;
+    max-width: 200px;
+  }
+  
+  .timeline-arrow {
+    position: relative;
+    right: auto;
+    top: auto;
+    transform: none;
+    margin: 0.5rem 0;
+    font-size: 1.5rem;
+    transform: rotate(90deg);
+  }
+}

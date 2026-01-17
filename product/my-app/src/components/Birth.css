@@ -1,0 +1,232 @@
+/* components/Birth.css */
+
+.birth {
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  background-color: #1E1E1E;
+  position: relative;
+}
+
+.section-content {
+  position: relative;
+  z-index: 2;
+  max-width: 1200px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 0 60px;
+}
+
+.birth__header {
+  text-align: left;
+  margin-bottom: 2rem;
+}
+
+.birth__main-title {
+  font-family: 'Actay', sans-serif;
+  font-size: 2.8rem;
+  font-weight: 700;
+  font-style: italic;
+  color: #FFFFFF;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  margin-bottom: 0.5rem;
+  line-height: 1;
+}
+
+.birth__subtitle {
+  font-size: 2rem;
+  font-weight: 700;
+  font-style: italic;
+  color: #FFFFFF;
+  margin-bottom: 0.5rem;
+  line-height: 1;
+}
+
+.title-line {
+  width: 60px;
+  height: 2px;
+  background-color: #FFFFFF;
+  margin-top: 0.5rem;
+}
+
+.birth__content {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 3rem;
+  position: relative;
+  min-height: 350px;
+}
+
+.birth__text {
+  flex: 1;
+  max-width: 600px;
+  height: 100%;
+  display: flex;
+  align-items: flex-start;
+}
+
+.birth__description {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  color: rgba(255, 255, 255, 0.9);
+  margin-top: 0;
+}
+
+.birth__polaroids {
+  display: flex;
+  align-items: flex-start;
+  gap: 1.5rem;
+  width: auto;
+  height: 100%;
+  position: relative;
+}
+
+.polaroid-item {
+  transition: all 0.3s ease;
+  flex-shrink: 0;
+}
+
+.polaroid-item:hover {
+  transform: translateY(-5px) !important;
+  z-index: 10;
+}
+
+/* Лесенка: первый поляроид на уровне заголовка, последний на уровне конца текста */
+.polaroid-item:nth-child(1) {
+  margin-top: 0;
+}
+
+.polaroid-item:nth-child(2) {
+  margin-top: 40px;
+}
+
+.polaroid-item:nth-child(3) {
+  margin-top: 80px;
+}
+
+/* Адаптивность */
+@media (max-width: 1200px) {
+  .section-content {
+    padding: 0 50px;
+  }
+  
+  .birth__content {
+    gap: 2.5rem;
+    min-height: 300px;
+  }
+  
+  .birth__main-title {
+    font-size: 2.5rem;
+  }
+  
+  .birth__subtitle {
+    font-size: 1.8rem;
+  }
+  
+  .polaroid-item:nth-child(2) {
+    margin-top: 35px;
+  }
+  
+  .polaroid-item:nth-child(3) {
+    margin-top: 70px;
+  }
+}
+
+@media (max-width: 992px) {
+  .birth__content {
+    flex-direction: column;
+    gap: 2rem;
+    min-height: auto;
+  }
+  
+  .birth__text {
+    max-width: 100%;
+    height: auto;
+  }
+  
+  .birth__description {
+    margin-top: 0;
+  }
+  
+  .birth__polaroids {
+    flex-direction: row;
+    justify-content: center;
+    width: 100%;
+    gap: 1rem;
+    height: auto;
+  }
+  
+  .polaroid-item:nth-child(2) {
+    margin-top: 20px;
+  }
+  
+  .polaroid-item:nth-child(3) {
+    margin-top: 40px;
+  }
+}
+
+@media (max-width: 768px) {
+  .section-content {
+    padding: 0 30px;
+  }
+  
+  .birth__main-title {
+    font-size: 2rem;
+  }
+  
+  .birth__subtitle {
+    font-size: 1.5rem;
+  }
+  
+  .birth__description {
+    font-size: 1rem;
+  }
+  
+  .birth__content {
+    gap: 1.5rem;
+  }
+  
+  .birth__polaroids {
+    gap: 0.8rem;
+  }
+  
+  .polaroid-item:nth-child(2) {
+    margin-top: 15px;
+  }
+  
+  .polaroid-item:nth-child(3) {
+    margin-top: 30px;
+  }
+}
+
+@media (max-width: 480px) {
+  .section-content {
+    padding: 0 20px;
+  }
+  
+  .birth__main-title {
+    font-size: 1.8rem;
+  }
+  
+  .birth__subtitle {
+    font-size: 1.3rem;
+  }
+  
+  .birth__polaroids {
+    flex-direction: column;
+    align-items: center;
+    gap: 0.5rem;
+  }
+  
+  .polaroid-item {
+    margin-top: 0 !important;
+  }
+  
+  .polaroid-item:nth-child(2),
+  .polaroid-item:nth-child(3) {
+    margin-top: 10px !important;
+  }
+}

@@ -1,0 +1,218 @@
+/* components/NationalTeam.css */
+
+.national-team {
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.national-team__background {
+  position: absolute;
+  top: 0;
+  left: 40%; 
+  width: 60%; 
+  height: 100%;
+  z-index: 1;
+}
+
+.national-team__bg-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 30%; 
+}
+
+.national-team__gradient-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(
+    to right,
+    #1E1E1E 0%,
+    rgba(30, 30, 30, 0.9) 15%,
+    rgba(30, 30, 30, 0.7) 30%,
+    rgba(30, 30, 30, 0.5) 50%,
+    rgba(30, 30, 30, 0.3) 70%,
+    transparent 100%
+  );
+}
+
+.section-content {
+  position: relative;
+  z-index: 2;
+  max-width: 1200px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 0 60px;
+}
+
+.national-team__header {
+  text-align: left;
+  margin-bottom: 2rem;
+}
+
+.national-team__main-title {
+  font-family: 'Actay', sans-serif;
+  font-size: 2.8rem;
+  font-weight: 700;
+  font-style: italic;
+  color: #FFFFFF;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  margin-bottom: 0.5rem;
+  line-height: 1;
+}
+
+.national-team__subtitle {
+  font-size: 2rem;
+  font-weight: 700;
+  font-style: italic;
+  color: #FFFFFF;
+  margin-bottom: 0.5rem;
+  line-height: 1;
+}
+
+.title-line {
+  width: 60px;
+  height: 2px;
+  background-color: #FFFFFF;
+  margin-top: 0.5rem;
+}
+
+.national-team__content {
+  position: relative;
+}
+
+.national-team__text {
+  max-width: 600px;
+  position: relative;
+  z-index: 3;
+}
+
+.national-team__description {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  color: rgba(255, 255, 255, 0.95);
+}
+
+/* Адаптивность */
+@media (max-width: 1200px) {
+  .section-content {
+    padding: 0 50px;
+  }
+  
+  .national-team__main-title {
+    font-size: 2.5rem;
+  }
+  
+  .national-team__subtitle {
+    font-size: 1.8rem;
+  }
+  
+  .national-team__background {
+    left: 45%;
+    width: 55%;
+  }
+}
+
+@media (max-width: 992px) {
+  .national-team__background {
+    left: 50%;
+    width: 50%;
+  }
+  
+  .national-team__text {
+    max-width: 500px;
+    background: rgba(30, 30, 30, 0.8);
+  }
+  
+  .national-team__gradient-overlay {
+    background: linear-gradient(
+      to right,
+      #1E1E1E 0%,
+      rgba(30, 30, 30, 0.95) 20%,
+      rgba(30, 30, 30, 0.8) 40%,
+      rgba(30, 30, 30, 0.6) 60%,
+      transparent 100%
+    );
+  }
+}
+
+@media (max-width: 768px) {
+  .section-content {
+    padding: 0 30px;
+  }
+  
+  .national-team__main-title {
+    font-size: 2rem;
+  }
+  
+  .national-team__subtitle {
+    font-size: 1.5rem;
+  }
+  
+  .national-team__description {
+    font-size: 1rem;
+  }
+  
+  .national-team__background {
+    left: 55%;
+    width: 45%;
+  }
+  
+  .national-team__text {
+    padding: 1.2rem;
+    
+  }
+  
+  .national-team__gradient-overlay {
+    background: linear-gradient(
+      to right,
+      #1E1E1E 0%,
+      rgba(30, 30, 30, 0.97) 25%,
+      rgba(30, 30, 30, 0.85) 50%,
+      rgba(30, 30, 30, 0.7) 75%,
+      transparent 100%
+    );
+  }
+}
+
+@media (max-width: 480px) {
+  .section-content {
+    padding: 0 20px;
+  }
+  
+  .national-team__main-title {
+    font-size: 1.8rem;
+  }
+  
+  .national-team__subtitle {
+    font-size: 1.3rem;
+  }
+  
+  .national-team__background {
+    left: 60%;
+    width: 40%;
+  }
+  
+  .national-team__text {
+    padding: 1rem;
+    background: rgba(30, 30, 30, 0.9);
+  }
+  
+  .national-team__gradient-overlay {
+    background: linear-gradient(
+      to right,
+      #1E1E1E 0%,
+      rgba(30, 30, 30, 0.99) 30%,
+      rgba(30, 30, 30, 0.9) 60%,
+      rgba(30, 30, 30, 0.8) 90%,
+      transparent 100%
+    );
+  }
+}

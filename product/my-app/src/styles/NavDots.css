@@ -1,0 +1,94 @@
+/* styles/NavDots.css */
+
+.nav-dots {
+  position: fixed;
+  top: 50%;
+  left: 30px;
+  transform: translateY(-50%);
+  z-index: 1000;
+}
+
+.nav-dots__list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  list-style: none;
+  background: transparent;
+}
+
+.nav-dots__item {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.nav-dots__dot {
+  width: 40px;
+  height: 40px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  background: transparent;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+  position: relative;
+  padding: 0;
+}
+
+.nav-dots__dot:hover {
+  border-color: rgba(255, 255, 255, 0.6);
+  transform: scale(1.1);
+}
+
+.nav-dots__dot.active {
+  border-color: #FFFFFF;
+  border-width: 2px;
+}
+
+.nav-dots__number {
+  font-family: 'Actay', sans-serif;
+  font-weight: 700;
+  font-style: italic;
+  font-size: 1.2rem;
+  color: #FFFFFF;
+}
+
+.nav-dots__dot.active .nav-dots__number {
+  color: #FFFFFF;
+}
+
+/* Адаптивность - перемещаем вверх на мобильных */
+@media (max-width: 768px) {
+  .nav-dots {
+    top: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    transform: none;
+  }
+  
+  .nav-dots__list {
+    flex-direction: row;
+    gap: 5px;
+  }
+  
+  .nav-dots__dot {
+    width: 35px;
+    height: 35px;
+  }
+  
+  .nav-dots__number {
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .nav-dots__dot {
+    width: 30px;
+    height: 30px;
+  }
+  
+  .nav-dots__number {
+    font-size: 0.9rem;
+  }
+}
